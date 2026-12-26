@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WestBox Fulfillment Oradea — Logistică eCommerce &amp; Cross-Border UE</title>
+  <meta name="description" content="Centru modern de fulfillment B2B în Oradea. Depozitare WMS, Pick &amp; Pack în aceeași zi până la 17:00, livrare 24h în România și 48h în Europa Centrală." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="WestBox Fulfillment Oradea">
+        <span class="brand-mark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+            <path d="m3.3 7 8.7 5 8.7-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>WestBox</strong>
+          <small>Fulfillment Oradea</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigație principală">
+        <a href="#services" data-i18n="nav_services">Servicii</a>
+        <a href="#oradea-hub" data-i18n="nav_hub">Avantajul Oradea</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Selectare limbă">
+          <button type="button" class="lang-btn active" data-lang="ro" title="Română">RO</button>
+          <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+          <button type="button" class="lang-btn" data-lang="hu" title="Magyar">HU</button>
+          <button type="button" class="lang-btn" data-lang="pl" title="Polski">PL</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Comută Dark Mode" title="Dark / Light Mode">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-i18n="nav_cta">Solicită Ofertă</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Deschide meniul" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">Hub Logistic Oradea · La 15 min de granița Borș (A3)</span>
+          </div>
+          <h1 data-i18n-html="hero_title">Fulfillment rapid din <span class="text-gradient">Oradea</span> pentru magazine online fără limite.</h1>
+          <p class="hero-subtitle" data-i18n-html="hero_subtitle">
+            Externalizează complet depozitarea, ambalarea și expedierea comenzilor. Procesăm în aceeași zi până la <strong>17:00</strong>, cu livrare <strong>24h în România</strong> și <strong>48h în Europa Centrală</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <span data-i18n="hero_cta_primary">Solicită Ofertă Personalizată</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn btn-outline btn-lg" data-i18n="hero_cta_secondary">
+              Explorează Serviciile
+            </a>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="kpi-item">
+              <span class="kpi-value" data-count="99.8" data-suffix="%">99.8%</span>
+              <span class="kpi-label" data-i18n="kpi_1">Acuratețe Pick &amp; Pack</span>
+            </div>
+            <div class="kpi-divider"></div>
+            <div class="kpi-item">
+              <span class="kpi-value">17:00</span>
+              <span class="kpi-label" data-i18n="kpi_2">Cut-off Same-Day Dispatch</span>
+            </div>
+            <div class="kpi-divider"></div>
+            <div class="kpi-item">
+              <span class="kpi-value" data-count="48" data-suffix="h">48h</span>
+              <span class="kpi-label" data-i18n="kpi_3">Livrare Cross-Border UE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-orb orb-1" aria-hidden="true"></div>
+          <div class="hero-orb orb-2" aria-hidden="true"></div>
+          <div class="hero-image-card tilt-3d">
+            <img src="assets/hero-warehouse.jpg" alt="Centru modern de fulfillment WestBox în Oradea cu rafturi și bandă automatizată" loading="eager" />
+            <div class="cube-3d-badge" aria-hidden="true">
+              <div class="cube-3d">
+                <span class="cube-face front">WB</span>
+                <span class="cube-face back">RO</span>
+                <span class="cube-face right">UE</span>
+                <span class="cube-face left">A3</span>
+                <span class="cube-face top">24h</span>
+                <span class="cube-face bottom">WMS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Strip -->
+      <div class="trust-strip">
+        <div class="container trust-inner">
+          <span class="trust-title" data-i18n="trust_title">Expediere zilnică din Oradea prin:</span>
+          <div class="trust-logos">
+            <span>Sameday &amp; Easybox</span>
+            <span>FAN Courier</span>
+            <span>Cargus</span>
+            <span>GLS Europe</span>
+            <span>DPD</span>
+            <span>Packeta</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="srv_eyebrow">Servicii B2B Complete</span>
+          <h2 data-i18n="srv_title">Tot fluxul tău logistic, într-un singur hub din Oradea</h2>
+          <p data-i18n="srv_desc">De la recepția containerelor și depozitare inteligentă, până la ambalare personalizată și procesarea retururilor.</p>
+        </div>
+
+        <!-- Interactive Service Tabs -->
+        <div class="service-tabs-wrapper">
+          <div class="service-tabs" role="tablist" aria-label="Categorii servicii fulfillment">
+            <button class="service-tab active" role="tab" aria-selected="true" data-service="storage">
+              <span class="tab-num">01</span>
+              <span data-i18n="tab_storage">Depozitare WMS</span>
+            </button>
+            <button class="service-tab" role="tab" aria-selected="false" data-service="pickpack">
+              <span class="tab-num">02</span>
+              <span data-i18n="tab_pickpack">Pick &amp; Pack</span>
+            </button>
+            <button class="service-tab" role="tab" aria-selected="false" data-service="shipping">
+              <span class="tab-num">03</span>
+              <span data-i18n="tab_shipping">Expediere RO &amp; UE</span>
+            </button>
+            <button class="service-tab" role="tab" aria-selected="false" data-service="returns">
+              <span class="tab-num">04</span>
+              <span data-i18n="tab_returns">Retururi &amp; QC</span>
+            </button>
+            <button class="service-tab" role="tab" aria-selected="false" data-service="b2b">
+              <span class="tab-num">05</span>
+              <span data-i18n="tab_b2b">Kitting &amp; Marketplace</span>
+            </button>
+          </div>
+
+          <div class="service-panel" id="servicePanel">
+            <div class="service-panel-grid">
+              <div class="service-panel-info">
+                <span class="service-tag">Recepție &amp; Stocare Clasa A</span>
+                <h3 id="spTitle">Depozitare Securizată &amp; Gestiune WMS în Timp Real</h3>
+                <p id="spDesc">Fiecare produs primit în centrul nostru din Oradea este verificat cantitativ și calitativ, etichetat cu cod de bare și alocat unei locații exacte. Vezi stocul în timp real, alerte de stoc minim și loturi/expirări direct din dashboard.</p>
+                <ul class="service-checklist" id="spList">
+                  <li>Recepție paleți, cutii sau containere cu raport foto în 24h</li>
+                  <li>Zone dedicate pentru produse standard, fragile sau cu temperatură controlată</li>
+                  <li>Plătești strict spațiul ocupat (pe raft sau pe palet), fără chirii fixe</li>
+                  <li>Inventar continuu (cycle count) cu acuratețe garantată 99.8%</li>
+                </ul>
+                <div class="service-metrics" id="spMetrics">
+                  <div class="sm-box"><strong>&lt; 24h</strong><span>Timp recepție marfă</span></div>
+                  <div class="sm-box"><strong>24/7</strong><span>Acces dashboard WMS</span></div>
+                  <div class="sm-box"><strong>0 RON</strong><span>Costuri fixe chirie</span></div>
+                </div>
+              </div>
+              <div class="service-panel-visual">
+                <img src="assets/pick-pack.jpg" id="spImage" alt="Stație modernă de pick and pack și control calitate WestBox" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oradea Strategic Hub & Interactive Transit Map -->
+    <section class="section section-tinted" id="oradea-hub">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="hub_eyebrow">Poziționare Strategică</span>
+          <h2 data-i18n="hub_title">De ce Oradea este cel mai bun hub de fulfillment din România</h2>
+          <p data-i18n="hub_desc">Situat lângă autostrada A3 și punctul de frontieră Borș II, depozitul nostru îți deschide simultan piața din România și Europa Centrală.</p>
+        </div>
+
+        <div class="hub-grid">
+          <!-- Interactive Map / Node Selector -->
+          <div class="hub-map-card">
+            <div class="hub-map-header">
+              <h3 data-i18n="hub_select_title">Selectează o destinație pentru timpii de tranzit</h3>
+              <span class="hub-origin-tag" data-i18n="hub_origin">Origine: Oradea (Bihor)</span>
+            </div>
+            <div class="hub-routes" id="hubRoutes">
+              <button class="route-node active" data-dest="ro">
+                <span class="rn-flag">🇷🇴</span>
+                <div>
+                  <strong data-i18n="dest_ro_name">România (Național)</strong>
+                  <small data-i18n="dest_ro_cities">București, Cluj, Timișoara, Iași</small>
+                </div>
+                <span class="rn-time">24h</span>
+              </button>
+              <button class="route-node" data-dest="hu">
+                <span class="rn-flag">🇭🇺</span>
+                <div>
+                  <strong data-i18n="dest_hu_name">Ungaria</strong>
+                  <small data-i18n="dest_hu_cities">Budapesta, Debrețin, Szeged</small>
+                </div>
+                <span class="rn-time">24–36h</span>
+              </button>
+              <button class="route-node" data-dest="at">
+                <span class="rn-flag">🇦🇹</span>
+                <div>
+                  <strong data-i18n="dest_at_name">Austria &amp; Slovacia</strong>
+                  <small data-i18n="dest_at_cities">Viena, Graz, Bratislava</small>
+                </div>
+                <span class="rn-time">48h</span>
+              </button>
+              <button class="route-node" data-dest="de">
+                <span class="rn-flag">🇩🇪</span>
+                <div>
+                  <strong data-i18n="dest_de_name">Germania &amp; Cehia</strong>
+                  <small data-i18n="dest_de_cities">München, Praga, Berlin</small>
+                </div>
+                <span class="rn-time">48–72h</span>
+              </button>
+              <button class="route-node" data-dest="pl">
+                <span class="rn-flag">🇵🇱</span>
+                <div>
+                  <strong data-i18n="dest_pl_name">Polonia &amp; Italia Nord</strong>
+                  <small data-i18n="dest_pl_cities">Varșovia, Cracovia, Milano</small>
+                </div>
+                <span class="rn-time">48–72h</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Destination Details Card -->
+          <div class="hub-detail-card" id="hubDetailCard">
+            <div class="hd-top">
+              <span class="hd-badge" id="hdBadge">🇷🇴 Piața Națională</span>
+              <div class="hd-speed">
+                <span id="hdTransit">24 ore</span>
+                <small data-i18n="hd_avg_time">Timp mediu livrare</small>
+              </div>
+            </div>
+            <h3 id="hdTitle">Acoperire 100% România cu ridicare la ora 17:00</h3>
+            <p id="hdDesc">Preluăm comenzile plasate până la ora 17:00 și le predăm în aceeași seară către hub-urile naționale Sameday, FAN Courier și Cargus, inclusiv pentru livrare la Easybox.</p>
+
+            <div class="hd-stats">
+              <div class="hd-stat">
+                <span data-i18n="hd_lbl_couriers">Curieri disponibili</span>
+                <strong id="hdCouriers">Sameday, FAN Courier, Cargus, DPD</strong>
+              </div>
+              <div class="hd-stat">
+                <span data-i18n="hd_lbl_cod">Ramburs (COD)</span>
+                <strong id="hdCod">Da, decontare rapidă</strong>
+              </div>
+              <div class="hd-stat">
+                <span data-i18n="hd_lbl_adv">Avantaj Oradea</span>
+                <strong id="hdAdvantage">Costuri operaționale cu ~25% mai mici față de București</strong>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-primary btn-block" data-i18n="hd_cta">Solicită ofertă pentru această rută</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="faq_eyebrow">Întrebări Frecvente</span>
+          <h2 data-i18n="faq_title">Tot ce trebuie să știi înainte de start</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              <span data-i18n="faq_q1">Există un volum minim de comenzi pentru a colabora cu WestBox Oradea?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a1">Nu impunem un prag rigid pentru magazinele aflate la început de drum. Lucrăm atât cu branduri care procesează 50–100 de comenzi pe lună, cât și cu retaileri care depășesc 10.000 de colete lunar.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q2">Cum trimit marfa către depozitul vostru din Oradea?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a2">Poți trimite marfa direct de la furnizor/fabrică sau prin orice transportator paletizat/curier către hub-ul nostru din Oradea (Zona Industrială Borș / Eurobusiness). Echipa noastră face recepția, numărătoarea și introducerea în WMS în maximum 24 de ore.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q3">Puteți folosi cutiile și materialele noastre personalizate (branding)?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a3">Da! Putem ambala comenzile în cutii standard optimizate sau în ambalajele tale personalizate, incluzând flyere, vouchere, bandă adezivă cu logo sau hârtie de mătase pentru o experiență premium de unboxing.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q4">Cum gestionați livrările cu ramburs (Cash on Delivery) și retururile?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a4">Poți folosi contractele tale cu curierii sau tarifele noastre negociate de volum (cu decontare directă în contul tău). Retururile ajung înapoi la Oradea, sunt inspectate foto/calitativ, iar produsele conforme reintră imediat în stocul vandabil.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q5">Sunteți un serviciu B2B sau vindeți și către clienți finali?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a5">WestBox Fulfillment este un operator logistic exclusiv B2B dedicat magazinelor online și distribuitorilor. Nu vindem produse către consumatorii finali — brandul tău rămâne mereu în centrul experienței clientului.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Quote Form Section -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="eyebrow light" data-i18n="cnt_eyebrow">Hai să scalăm împreună</span>
+            <h2 data-i18n="cnt_title">Solicită o ofertă personalizată pentru magazinul tău</h2>
+            <p data-i18n="cnt_desc">Completează detaliile de mai jos, iar un specialist logistic din Oradea îți va trimite oferta tarifară și un demo WMS în mai puțin de 4 ore lucrătoare.</p>
+
+            <div class="contact-details">
+              <div class="cd-item">
+                <strong data-i18n="cnt_loc_lbl">Locație Hub Logistic</strong>
+                <span data-i18n="cnt_loc_val">Parcul Industrial Eurobusiness / Șoseaua Borșului, Oradea, Bihor</span>
+              </div>
+              <div class="cd-item">
+                <strong data-i18n="cnt_hrs_lbl">Program Operare</strong>
+                <span data-i18n="cnt_hrs_val">Luni – Vineri: 08:00 – 18:00 (Cut-off comenzi: 17:00)</span>
+              </div>
+              <div class="cd-item">
+                <strong data-i18n="cnt_dir_lbl">Contact Direct B2B</strong>
+                <span>office@westbox-oradea.ro · +40 359 000 120</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="quoteForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="qName" data-i18n="frm_name">Nume complet *</label>
+                <input type="text" id="qName" name="name" placeholder="Ex: Andrei Popescu" data-i18n-placeholder="frm_name_ph" required />
+              </div>
+              <div class="form-group">
+                <label for="qCompany" data-i18n="frm_company">Magazin Online / Companie *</label>
+                <input type="text" id="qCompany" name="company" placeholder="Ex: BrandShop.ro SRL" data-i18n-placeholder="frm_company_ph" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="qEmail" data-i18n="frm_email">Email business *</label>
+                <input type="email" id="qEmail" name="email" placeholder="andrei@brandshop.ro" required />
+              </div>
+              <div class="form-group">
+                <label for="qPhone" data-i18n="frm_phone">Telefon *</label>
+                <input type="tel" id="qPhone" name="phone" placeholder="07xx xxx xxx" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="qCategory" data-i18n="frm_cat">Categorie produse</label>
+                <select id="qCategory" name="category">
+                  <option value="Fashion" data-i18n="cat_fashion">Fashion &amp; Încălțăminte</option>
+                  <option value="Beauty" data-i18n="cat_beauty">Cosmetice &amp; Beauty</option>
+                  <option value="Electronics" data-i18n="cat_electronics">Electronice &amp; Gadgeturi</option>
+                  <option value="Home" data-i18n="cat_home">Casă &amp; Grădină</option>
+                  <option value="Other" data-i18n="cat_other">Altele</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="qOrders" data-i18n="frm_orders">Volum estimat (comenzi/lună)</label>
+                <input type="text" id="qOrders" name="orders" value="500 / lună" data-i18n-placeholder="frm_orders_ph" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="qNotes" data-i18n="frm_notes">Detalii produse / cerințe speciale</label>
+              <textarea id="qNotes" name="notes" rows="3" placeholder="Tip produse, greutate medie, necesar livrare Ungaria/UE..." data-i18n-placeholder="frm_notes_ph"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg" data-i18n="frm_submit">
+              Trimite Cererea de Ofertă
+            </button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>WestBox Fulfillment Oradea</strong>
+        <p data-i18n="ftr_desc">Operator logistic B2B pentru eCommerce. Depozitare, Pick &amp; Pack și expediere rapidă în România și Europa Centrală.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services" data-i18n="nav_services">Servicii</a>
+        <a href="#oradea-hub" data-i18n="ftr_hub">Hub Oradea</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="ftr_contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="yearNow"></span> WestBox Fulfillment Oradea. <span data-i18n="ftr_rights">Toate drepturile rezervate.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
